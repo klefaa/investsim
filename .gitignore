@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Reports
+reports/*.png
+reports/*.html
+reports/coverage_html/
+
+# Config with secrets (if any)
+.env
+config/*.local.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log

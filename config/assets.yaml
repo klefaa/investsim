@@ -1,0 +1,28 @@
+assets:
+  - name: "Stocks"
+    expected_returns:
+      optimistic: 0.45
+      baseline: 0.08
+      pessimistic: -0.35
+    risk_volatility: 0.25
+
+  - name: "Bonds"
+    expected_returns:
+      optimistic: 0.05
+      baseline: 0.04
+      pessimistic: 0.03
+    risk_volatility: 0.05
+
+  - name: "Gold"
+    expected_returns:
+      optimistic: 0.10
+      baseline: 0.12
+      pessimistic: 0.18
+    risk_volatility: 0.18
+
+correlation_matrix:
+  - [1.0, 0.2, 0.0]
+  - [0.2, 1.0, 0.1]
+  - [0.0, 0.1, 1.0]
+
+risk_free_rate: 0.02

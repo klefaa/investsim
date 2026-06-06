@@ -1,0 +1,16 @@
+services:
+  investsim:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: investsim
+    ports:
+      - "8501:8501"
+      - "8000:8000"
+    volumes:
+      - ../config:/app/config:ro
+      - ../reports:/app/reports
+    environment:
+      - PYTHONUNBUFFERED=1
+      - LOG_LEVEL=INFO
+    command: --criterion hurwicz --alpha 0.6 --verbose

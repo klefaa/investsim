@@ -1,0 +1,6 @@
+constraints:
+  min_weight: 0.0
+  max_weight: 1.0          # ← добавить эту строку
+  max_single_weight: 0.6
+  sum_weights: 1.0
+  target_return: 0.08
